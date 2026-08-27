@@ -6,8 +6,13 @@ import FeatureGroup from '@/app/components/organism/FeaturesGroup';
 import Price from '@/app/components/organism/Price';
 import Contact from '@/app/components/organism/Contact';
 
+
+
+
 export default function Home() {
-  return (
+ return <h1>Hola desde Next.js 🚀</h1>;
+}
+{/*   return (
     <div className=''>
       <Hero />
       <div>
@@ -41,3 +46,4 @@ export default function Home() {
     </div>
   );
 }
+*/}
