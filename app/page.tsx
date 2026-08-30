@@ -10,9 +10,7 @@ import Contact from '@/app/components/organism/Contact';
 
 
 export default function Home() {
- return <h1>Hola desde Next.js 🚀</h1>;
-}
-{/*   return (
+  return (
     <div className=''>
       <Hero />
       <div>
@@ -46,4 +44,3 @@ export default function Home() {
     </div>
   );
 }
-*/}
